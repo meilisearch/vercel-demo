@@ -1,15 +1,10 @@
-const watchTasks = async (client, uid) => {
-  console.log(`Start update watch for ${uid}`)
-  console.log('-------------')
-  try {
-    const tasks = await client.index(uid).getTasks()
-    console.log(`${uid} index: adding documents`)
-    console.log('-------------')
-    await client.index(uid).waitForTasks(tasks)
-    console.log(`All documents added to "${uid}"`)
-  } catch (e) {
-    console.error(e)
+const watchTask = async (client, uid, taskUid) => {
+  console.log(`${uid} index: adding documents`)
+  const task = await client.waitForTask(taskUid, { timeOutMs: 60000 })
+  if (task.status !== 'succeeded') {
+    throw new Error(`Adding documents to "${uid}" failed`)
   }
+  console.log(`All documents added to "${uid}"`)
 }
 
 const checkData = async (client, indexName) => {
@@ -28,7 +23,7 @@ const checkData = async (client, indexName) => {
 }
 
 const utils = {
-  watchTasks,
+  watchTask,
   checkData,
 }
 
