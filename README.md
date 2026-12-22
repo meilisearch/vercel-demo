@@ -29,12 +29,12 @@ A ready-to-deploy copy of the "Where to Watch" demo: a website that lets you kno
 
 ## Deployment
 
-1. Click the 'Deploy' button below and follow the instructions. Vercel opens Meilisearch Cloud in a new window: select or create a Meilisearch Cloud project there
+1. Click the 'Deploy' button below and follow the instructions. At the "Add Integrations" step, click **Add** next to Meilisearch Cloud, not **Skip**. Vercel opens Meilisearch Cloud in a new window: select or create a Meilisearch Cloud project there
 2. The first deployment can fail because the integration has not added the Meilisearch credentials to Vercel yet. In your Vercel project settings, check that the `MEILISEARCH_URL`, `MEILISEARCH_SEARCH_KEY`, and `MEILISEARCH_ADMIN_KEY` environment variables exist
 3. Once the variables exist, **redeploy** the project from the Vercel dashboard so it can use them
 4. Open the deployed application and click **Add documents** to add the sample movies to your Meilisearch project
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmeilisearch%2Fvercel-demo&project-name=meilisearch-starter-demo&repository-name=meilisearch-starter-demo&integration-ids=oac_VnRV92Cy6BoP96QY6Rkc5898)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmeilisearch%2Fvercel-demo&project-name=meilisearch-starter-demo&repository-name=meilisearch-starter-demo&integration-ids=oac_VnRV92Cy6BoP96QY6Rkc5898&skippable-integrations=1)
 
 ## Live demo
 
