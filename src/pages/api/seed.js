@@ -15,7 +15,7 @@ async function handler(req, res) {
   } catch (error) {
     console.error(error)
     res.status(500).json({
-      error: { message: 'Internal Server Error' },
+      error: { message: error.message },
     })
   }
 }
