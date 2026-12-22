@@ -15,15 +15,15 @@
 </h4>
 
 <p align="center">
-  <a href="https://github.com/meilisearch/vercel-demo/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-informational" alt="License"></a>
+  <a href="https://github.com/meilisearch/vercel-template/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-informational" alt="License"></a>
 </p>
 <br/>
 
-A website that lets you know where to watch a movie built on [Next.js](https://nextjs.org/) and [Meilisearch](https://www.meilisearch.com), deployed on [Vercel](https://vercel.com/) with the [Meilisearch Cloud integration for Vercel](https://vercel.com/marketplace/meilisearch-cloud).
+A ready-to-deploy copy of the "Where to Watch" demo: a website that lets you know where to watch a movie, built on [Next.js](https://nextjs.org/) and [Meilisearch](https://www.meilisearch.com). Deploy it to your own [Vercel](https://vercel.com/) account in one click with the [Meilisearch Cloud integration for Vercel](https://vercel.com/marketplace/meilisearch-cloud). It comes with 1000 sample movies in English, Japanese, and Thai.
 
 <p align="center">
   <a href="https://where2watch.meilisearch.com/" target="_blank">
-    <img src="https://github.com/meilisearch/meilisearch/blob/2dfbb6813ab60b16a97e2fed234bb2dd789a1a25/assets/demo-dark.gif" alt="A dark colored application for finding movies screening near the user">
+    <img src="https://github.com/meilisearch/meilisearch/blob/2dfbb6813ab60b16a97e2fed234bb2dd789a1a25/assets/demo-dark.gif" alt="A dark colored application to find where to watch a movie">
   </a>
 </p>
 
@@ -34,11 +34,13 @@ A website that lets you know where to watch a movie built on [Next.js](https://n
 3. Once the variables exist, **redeploy** the project from the Vercel dashboard so it can use them
 4. Open the deployed application and click **Add documents** to add the sample movies to your Meilisearch project
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmeilisearch%2Fvercel-demo&project-name=meilisearch-starter-demo&repository-name=meilisearch-starter-demo&integration-ids=oac_VnRV92Cy6BoP96QY6Rkc5898)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmeilisearch%2Fvercel-template&project-name=meilisearch-starter-demo&repository-name=meilisearch-starter-demo&integration-ids=oac_VnRV92Cy6BoP96QY6Rkc5898)
 
-## Demo
+## Live demo
 
 [https://where2watch.meilisearch.com/](https://where2watch.meilisearch.com/?utm_campaign=vercel-demo&utm_source=github)
+
+The live demo runs a more recent version of this application, with features such as hybrid search. Its source code is in [meilisearch/demo-movies](https://github.com/meilisearch/demo-movies).
 
 ## Vercel + Meilisearch Integration
 

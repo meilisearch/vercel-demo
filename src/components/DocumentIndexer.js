@@ -88,7 +88,6 @@ export default function DocumentProvisioning() {
     setIsSubmitting(true)
 
     const res = await fetch('/api/seed')
-    console.log(res)
 
     if (res.ok) {
       window.location.reload()

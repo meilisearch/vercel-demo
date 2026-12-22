@@ -30,7 +30,8 @@ const Home = ({ host, apiKey }) => {
   const { t } = useTranslation('common')
   const [client, setClient] = React.useState(null)
   const [selectedLanguage, setSelectedLanguage] = React.useState(null)
-  const [hasDocuments, setHasDocuments] = React.useState(false)
+  // null until the first answer of /api/stats, to not show the "Add documents" screen by mistake
+  const [hasDocuments, setHasDocuments] = React.useState(null)
 
   const setSelectedCountry = React.useCallback(
     country => {
@@ -65,12 +66,13 @@ const Home = ({ host, apiKey }) => {
         return response.json()
       })
       .then(data => {
-        data.result === 0 ? setHasDocuments(false) : setHasDocuments(true)
+        setHasDocuments(data.result > 0)
       })
       .catch(error => {
         console.error('Error fetching data:', error)
+        setHasDocuments(false)
       })
-  })
+  }, [])
 
   if (!host || !apiKey) return <div>{t('connexionFailed')}</div>
 
@@ -84,6 +86,7 @@ const Home = ({ host, apiKey }) => {
           <meta name="description" content={t('meta.description')} />
         </Head>
         {client &&
+          hasDocuments !== null &&
           (hasDocuments ? (
             <InstantSearch
               indexName={selectedLanguage.indexName}
