@@ -15,7 +15,7 @@
 </h4>
 
 <p align="center">
-  <a href="https://github.com/meilisearch/vercel-demo/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-informational" alt="License"></a>
+  <a href="https://github.com/meilisearch/vercel-template/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-informational" alt="License"></a>
 </p>
 <br/>
 
@@ -34,7 +34,7 @@ A ready-to-deploy copy of the "Where to Watch" demo: a website that lets you kno
 3. Once the variables exist, **redeploy** the project from the Vercel dashboard so it can use them
 4. Open the deployed application and click **Add documents** to add the sample movies to your Meilisearch project
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmeilisearch%2Fvercel-demo&project-name=meilisearch-starter-demo&repository-name=meilisearch-starter-demo&integration-ids=oac_VnRV92Cy6BoP96QY6Rkc5898)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmeilisearch%2Fvercel-template&project-name=meilisearch-starter-demo&repository-name=meilisearch-starter-demo&integration-ids=oac_VnRV92Cy6BoP96QY6Rkc5898)
 
 ## Live demo
 
